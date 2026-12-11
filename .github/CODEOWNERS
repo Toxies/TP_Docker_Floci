@@ -20,6 +20,6 @@
 /observability/          @Toxies
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @loicanglard @NjwHmn @Toxies
-/tests/                  @LOGIN_API @loicanglard @NjwHmn @Toxies
-/RENDU.md                @LOGIN_API @loicanglard @NjwHmn @Toxies
+/docs/                   @robinkgit @loicanglard @NjwHmn @Toxies
+/tests/                  @robinkgit @loicanglard @NjwHmn @Toxies
+/RENDU.md                @robinkgit @loicanglard @NjwHmn @Toxies
