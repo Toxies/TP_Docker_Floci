@@ -16,10 +16,10 @@
 /stack.yml               @LOGIN_INFRA
 
 # Rôle 4 — CI & Ops
-/.github/workflows/      @LOGIN_OPS
-/observability/          @LOGIN_OPS
+/.github/workflows/      @Toxies
+/observability/          @Toxies
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
-/tests/                  @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
+/docs/                   @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Toxies
+/tests/                  @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Toxies
+/RENDU.md                @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Toxies
