@@ -6,65 +6,27 @@
 > par les rôles concernés.
 >
 > Validé par : API ☐ · Worker ☐ · Plateforme ☐ · CI & Ops ☐
+## Objectif
 
-## Ressources AWS (Floci)
+Se mettre d'accord **avant de coder** sur tout ce qui est partagé entre les rôles.
+Le contrat est rédigé dans `docs/CONTRAT.md` (par une PR qui ferme cette issue).
 
-| Élément | Valeur |
-|---|---|
-| Endpoint (dans le réseau Docker) | `http://floci:4566` |
-| Région | `us-east-1` |
-| Bucket S3 | `uploads` |
-| Queue SQS | `jobs` |
-| Dead-letter queue | `jobs-dlq`, `maxReceiveCount=` … |
-| Table DynamoDB | `results`, clé de partition … |
-| Clé S3 d'un fichier | … |
+## À décider ensemble
 
-## Message SQS (JSON, publié par l'API)
+- [ ] Noms : bucket S3, queue SQS (+ DLQ, `maxReceiveCount`), table DynamoDB et sa clé
+- [ ] Format exact du message SQS (champs, types, exemple JSON)
+- [ ] Format de l'item DynamoDB (champs, statuts possibles)
+- [ ] Routes de l'API : méthode, chemin, codes de retour, corps de réponse
+- [ ] Métriques Prometheus exposées par l'API et le worker
+- [ ] Variables d'environnement communes et noms des Docker secrets
+- [ ] Ports internes (API, métriques du worker)
 
-```json
-{
-  "job_id": "…",
-  "…": "…"
-}
-```
+## Validation
 
-## Item DynamoDB (`results`)
+Chaque membre **commente cette issue** avec « ✅ validé pour le rôle <rôle> » et, si besoin,
+ses remarques. L'issue n'est fermée qu'après le commentaire des 4 rôles.
 
-| Attribut | Type | Écrit par | Remarque |
-|---|---|---|---|
-| `job_id` | S | | clé de partition |
-| `status` | S | | valeurs possibles : … |
-| … | | | |
-
-## API HTTP (port 8000)
-
-| Route | Requête | Réponses |
-|---|---|---|
-| `POST /upload` | | |
-| `GET /status/<job_id>` | | |
-| `GET /healthz` | | |
-| `GET /metrics` | | |
-
-## Gestion des erreurs du worker
-
-| Cas | Décision |
-|---|---|
-| Succès | |
-| Fichier S3 absent | |
-| Message illisible | |
-
-## Métriques Prometheus
-
-| Service | Port | Métriques |
-|---|---|---|
-| API | | |
-| Worker | | |
-
-## Configuration commune
-
-| Variable | Défaut |
-|---|---|
-| `AWS_ENDPOINT_URL` | |
-| … | |
-
-**Secrets** : noms des Docker secrets, chemin de lecture, comportement si absents : …
+- [x] API
+- [x] Worker
+- [x] Plateforme
+- [x] CI & Ops
