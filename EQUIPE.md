@@ -6,10 +6,10 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @robinkgit | API | Kichenassamy Robin |
-| @loicanglard | Worker | Loïc Anglard |
-| @NjwHmn | Plateforme | Hammani Najewa |
-| @Toxies | CI & Ops | Batard Plaza Esteban |
+| @LOGIN_API | API | <nom prénom> |
+| @LOGIN_WORKER | Worker | <nom prénom> |
+| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @Toxies | CI & Ops | Batard Plaza |
 
 <!--
 Règles :

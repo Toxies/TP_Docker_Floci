@@ -5,21 +5,21 @@
 # Équipe de 3 : la même personne remplace les placeholders LOGIN_INFRA et LOGIN_OPS.
 
 # Rôle 1 — API
-/api/                    @robinkgit
+/api/                    @LOGIN_API
 
 # Rôle 2 — Worker
-/worker/                 @loicanglard
+/worker/                 @LOGIN_WORKER
 
 # Rôle 3 — Plateforme
-/infra/                  @NjwHmn
-/compose.yml             @NjwHmn
-/stack.yml               @NjwHmn
+/infra/                  @LOGIN_INFRA
+/compose.yml             @LOGIN_INFRA
+/stack.yml               @LOGIN_INFRA
 
 # Rôle 4 — CI & Ops
 /.github/workflows/      @Toxies
 /observability/          @Toxies
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @loicanglard @NjwHmn @Toxies
-/tests/                  @LOGIN_API @loicanglard @NjwHmn @Toxies
-/RENDU.md                @LOGIN_API @loicanglard @NjwHmn @Toxies
+/docs/                   @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Toxies
+/tests/                  @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Toxies
+/RENDU.md                @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Toxies
