@@ -1,15 +1,15 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** : TP_Docker_Floci
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : https://github.com/Toxies/TP_Docker_Floci
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @robinkgit | API | Kichenassamy Robin |
 | @LOGIN_WORKER | Worker | <nom prénom> |
-| @NjwHmn | Plateforme | <Hammani Najewa> |
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @NjwHmn | Plateforme | Hammani Najewa |
+| @Toxies | CI & Ops | Batard Plaza Esteban |
 
 <!--
 Règles :
