@@ -5,7 +5,7 @@
 # Équipe de 3 : la même personne remplace les placeholders LOGIN_INFRA et LOGIN_OPS.
 
 # Rôle 1 — API
-/api/                    @LOGIN_API
+/api/                    @robinkgit
 
 # Rôle 2 — Worker
 /worker/                 @LOGIN_WORKER
