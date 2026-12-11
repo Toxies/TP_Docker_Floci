@@ -8,7 +8,7 @@
 /api/                    @robinkgit
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @loicanglard
 
 # Rôle 3 — Plateforme
 /infra/                  @NjwHmn
@@ -20,6 +20,6 @@
 /observability/          @Toxies
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @NjwHmn @Toxies
-/tests/                  @LOGIN_API @LOGIN_WORKER @NjwHmn @Toxies
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @NjwHmn @Toxies
+/docs/                   @LOGIN_API @loicanglard @NjwHmn @Toxies
+/tests/                  @LOGIN_API @loicanglard @NjwHmn @Toxies
+/RENDU.md                @LOGIN_API @loicanglard @NjwHmn @Toxies

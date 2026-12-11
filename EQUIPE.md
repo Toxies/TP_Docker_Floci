@@ -7,7 +7,7 @@
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
 | @robinkgit | API | Kichenassamy Robin |
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @loicanglard | Worker | Loïc Anglard |
 | @NjwHmn | Plateforme | Hammani Najewa |
 | @Toxies | CI & Ops | Batard Plaza Esteban |
 
