@@ -11,15 +11,15 @@
 /worker/                 @LOGIN_WORKER
 
 # Rôle 3 — Plateforme
-/infra/                  @LOGIN_INFRA
-/compose.yml             @LOGIN_INFRA
-/stack.yml               @LOGIN_INFRA
+/infra/                  @NjwHmn
+/compose.yml             @NjwHmn
+/stack.yml               @NjwHmn
 
 # Rôle 4 — CI & Ops
 /.github/workflows/      @Toxies
 /observability/          @Toxies
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Toxies
-/tests/                  @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Toxies
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @Toxies
+/docs/                   @LOGIN_API @LOGIN_WORKER @NjwHmn @Toxies
+/tests/                  @LOGIN_API @LOGIN_WORKER @NjwHmn @Toxies
+/RENDU.md                @LOGIN_API @LOGIN_WORKER @NjwHmn @Toxies

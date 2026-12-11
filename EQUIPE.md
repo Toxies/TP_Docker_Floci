@@ -8,8 +8,8 @@
 |---|---|---|
 | @robinkgit | API | Kichenassamy Robin |
 | @LOGIN_WORKER | Worker | <nom prénom> |
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
-| @Toxies | CI & Ops | Batard Plaza |
+| @NjwHmn | Plateforme | Hammani Najewa |
+| @Toxies | CI & Ops | Batard Plaza Esteban |
 
 <!--
 Règles :
